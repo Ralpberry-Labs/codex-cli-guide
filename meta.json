@@ -1,0 +1,5 @@
+{
+  "description": "Codex CLI guide: install, sign-in, config.toml, AGENTS.md, sandbox and approval modes, codex exec for CI, MCP servers, profiles, local models, slash commands cheat sheet and workflows, with templates and an AGENTS.md chain checker.",
+  "topics": ["codex-cli", "openai-codex", "codex", "agents-md", "ai-coding-agent", "terminal", "cli", "developer-tools", "mcp", "ai-coding", "config-toml", "cheatsheet", "llm"],
+  "pages": true
+}

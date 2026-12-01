@@ -1,0 +1,6 @@
+title: "Codex CLI Guide: Setup, config.toml, AGENTS.md, Approval Modes and Real Workflows"
+description: "Codex CLI guide: install, sign-in, config.toml, AGENTS.md, sandbox and approval modes, codex exec for CI, MCP servers, profiles, local models, slash commands cheat sheet and workflows, with templates and an AGENTS.md chain checker."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

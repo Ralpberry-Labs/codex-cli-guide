@@ -1,0 +1,42 @@
+# ~/.codex/config.toml: a sensible starting point.
+# Key names follow the Codex configuration reference at the time of writing.
+# Run `codex features` and see the config reference for the current list.
+
+# Model: leave unset to use the default, or pick one you have access to (see /model).
+# model = "<model-name>"
+model_reasoning_effort = "medium"     # supported values depend on the model
+
+# Permissions: the "Auto" preset. Edits and commands inside the workspace run without
+# prompts; edits outside it and network access require approval.
+approval_policy = "on-request"        # on-request | never (or a granular table)
+sandbox_mode = "workspace-write"      # read-only | workspace-write | danger-full-access
+
+[sandbox_workspace_write]
+network_access = false                # opt in only when a task needs it
+# writable_roots = ["/absolute/path/to/extra/dir"]
+
+# Web search: cached results by default; "live" fetches pages, "disabled" turns it off.
+web_search = "cached"
+
+# Keep credentials in the OS keychain instead of ~/.codex/auth.json when available.
+cli_auth_credentials_store = "auto"   # file | keyring | auto | ephemeral
+
+# Only forward the environment variables commands actually need.
+[shell_environment_policy]
+ignore_default_excludes = false       # filter names containing KEY, SECRET or TOKEN
+
+# Larger budget for AGENTS.md files in big monorepos (default 32 KiB).
+# project_doc_max_bytes = 65536
+# project_doc_fallback_filenames = ["CONTRIBUTING.md"]
+
+[tui]
+notifications = true
+
+# Example MCP servers. Remove what you do not use.
+# [mcp_servers.playwright]
+# command = "npx"
+# args = ["-y", "@playwright/mcp@latest"]
+#
+# [mcp_servers.docs]
+# url = "https://mcp.example.com/mcp"
+# bearer_token_env_var = "DOCS_MCP_TOKEN"

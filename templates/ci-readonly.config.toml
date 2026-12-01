@@ -1,0 +1,7 @@
+# ~/.codex/ci-readonly.config.toml: a profile for automated, read-only analysis.
+# Use with: codex exec --profile ci-readonly "<task>"
+# Profile files contain top-level keys only (no [profiles.*] table).
+approval_policy = "never"
+sandbox_mode = "read-only"
+web_search = "disabled"
+model_reasoning_effort = "low"
